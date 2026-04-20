@@ -1,0 +1,8 @@
+streamlit
+pandas
+nltk
+wordcloud
+matplotlib
+pillow
+qrcode[pil]
+scikit-learn
